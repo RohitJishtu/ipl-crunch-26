@@ -1,0 +1,3 @@
+# IPL Crunch '26 — Python 3.10+ recommended
+# The analysis pipeline uses only the Python standard library.
+# No pip install step is required for the core build.

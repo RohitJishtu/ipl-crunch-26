@@ -1,0 +1,41 @@
+match_id,season,venue,team1,team2,toss_decision,winner,loser,batting_lift,bowling_lift,driver
+1082591,2017,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Royal Challengers Bengaluru,field,Sunrisers Hyderabad,Royal Challengers Bengaluru,1.817952211276463,-0.1923646536119783,Batting-led
+1082592,2017,Maharashtra Cricket Association Stadium,Rising Pune Supergiants,Mumbai Indians,field,Rising Pune Supergiants,Mumbai Indians,1.343553592661797,-0.7118423431567535,Batting-led
+1082593,2017,Saurashtra Cricket Association Stadium,Gujarat Lions,Kolkata Knight Riders,field,Kolkata Knight Riders,Gujarat Lions,4.03382667103755,-0.6673015411456795,Batting-led
+1082594,2017,Holkar Cricket Stadium,Punjab Kings,Rising Pune Supergiants,field,Punjab Kings,Rising Pune Supergiants,0.08067159302267157,-0.0649821640903685,Balanced
+1082595,2017,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,bat,Royal Challengers Bengaluru,Delhi Capitals,-0.7033980582524286,1.1962044630936486,Bowling-led
+1082596,2017,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Gujarat Lions,field,Sunrisers Hyderabad,Gujarat Lions,0.5002102757925897,1.732698458854319,Bowling-led
+1082597,2017,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,field,Mumbai Indians,Kolkata Knight Riders,0.5874725952575925,-0.5293322890150769,Batting-led
+1082598,2017,Holkar Cricket Stadium,Punjab Kings,Royal Challengers Bengaluru,bat,Punjab Kings,Royal Challengers Bengaluru,1.7939202318611471,1.153398058252428,Batting-led
+1082599,2017,Maharashtra Cricket Association Stadium,Rising Pune Supergiants,Delhi Capitals,field,Delhi Capitals,Rising Pune Supergiants,1.9537955369063518,1.404605464775611,Batting-led
+1082600,2017,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,field,Mumbai Indians,Sunrisers Hyderabad,0.029699486013894827,0.6320477887235381,Bowling-led
+1082601,2017,Eden Gardens,Kolkata Knight Riders,Punjab Kings,field,Kolkata Knight Riders,Punjab Kings,1.9929686526514399,0.05090735434574967,Batting-led
+1082602,2017,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,field,Mumbai Indians,Royal Challengers Bengaluru,-0.7890426125954599,1.4533980582524286,Bowling-led
+1082603,2017,Saurashtra Cricket Association Stadium,Gujarat Lions,Rising Pune Supergiants,field,Gujarat Lions,Rising Pune Supergiants,1.0728570967012363,-0.46498216409036885,Batting-led
+1082604,2017,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,field,Kolkata Knight Riders,Sunrisers Hyderabad,0.22933228901507619,0.7820477887235384,Bowling-led
+1082605,2017,Feroz Shah Kotla,Delhi Capitals,Punjab Kings,bat,Delhi Capitals,Punjab Kings,1.1037955369063521,1.70090735434575,Bowling-led
+1082606,2017,Wankhede Stadium,Mumbai Indians,Gujarat Lions,field,Mumbai Indians,Gujarat Lions,0.5887654200798291,-0.3173015411456799,Batting-led
+1082607,2017,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Rising Pune Supergiants,field,Rising Pune Supergiants,Royal Challengers Bengaluru,-0.03501783590963292,1.853398058252428,Bowling-led
+1082608,2017,Feroz Shah Kotla,Delhi Capitals,Kolkata Knight Riders,bat,Kolkata Knight Riders,Delhi Capitals,0.150340692376421,-0.10379553690635035,Batting-led
+1082609,2017,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Punjab Kings,field,Sunrisers Hyderabad,Punjab Kings,-0.5820477887235391,0.720398879769478,Bowling-led
+1082610,2017,Saurashtra Cricket Association Stadium,Gujarat Lions,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,Gujarat Lions,2.0966019417475703,-1.1173015411456824,Batting-led
+1082611,2017,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Delhi Capitals,bat,Sunrisers Hyderabad,Delhi Capitals,1.0179522112764605,-0.5037955369063507,Batting-led
+1082612,2017,Holkar Cricket Stadium,Punjab Kings,Mumbai Indians,field,Mumbai Indians,Punjab Kings,4.350552020576107,-1.349092645654249,Batting-led
+1082613,2017,Eden Gardens,Kolkata Knight Riders,Gujarat Lions,field,Gujarat Lions,Kolkata Knight Riders,1.771846995691135,-0.9793322890150762,Batting-led
+1082614,2017,Wankhede Stadium,Mumbai Indians,Delhi Capitals,field,Mumbai Indians,Delhi Capitals,-1.3881576568432479,1.8962044630936479,Bowling-led
+1082615,2017,Maharashtra Cricket Association Stadium,Rising Pune Supergiants,Sunrisers Hyderabad,field,Rising Pune Supergiants,Sunrisers Hyderabad,0.8649821640903674,-0.2679522112764605,Batting-led
+1082616,2017,Saurashtra Cricket Association Stadium,Gujarat Lions,Punjab Kings,field,Punjab Kings,Gujarat Lions,0.8490926456542507,0.38269845885431764,Batting-led
+1082617,2017,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,field,Kolkata Knight Riders,Royal Challengers Bengaluru,-1.6527189930362054,3.4844325410110493,Bowling-led
+1082618,2017,Wankhede Stadium,Mumbai Indians,Rising Pune Supergiants,field,Rising Pune Supergiants,Mumbai Indians,-0.08501783590963186,0.6381576568432479,Bowling-led
+1082620,2017,Maharashtra Cricket Association Stadium,Rising Pune Supergiants,Kolkata Knight Riders,field,Kolkata Knight Riders,Rising Pune Supergiants,1.7577726559875533,-1.0149821640903678,Batting-led
+1082621,2017,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Lions,field,Gujarat Lions,Royal Challengers Bengaluru,1.2763376857239948,1.853398058252428,Bowling-led
+1082622,2017,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,field,Kolkata Knight Riders,Delhi Capitals,1.4864751461579342,0.29620446309364823,Batting-led
+1082623,2017,"Punjab Cricket Association Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,field,Sunrisers Hyderabad,Punjab Kings,1.817952211276463,-0.49909264565425104,Batting-led
+1082624,2017,Maharashtra Cricket Association Stadium,Rising Pune Supergiants,Royal Challengers Bengaluru,field,Rising Pune Supergiants,Royal Challengers Bengaluru,-0.2350178359096322,3.7533980582524276,Bowling-led
+1082625,2017,Saurashtra Cricket Association Stadium,Gujarat Lions,Mumbai Indians,bat,tie,Mumbai Indians,0.0,0.6161576568432476,Bowling-led
+1082626,2017,"Punjab Cricket Association Stadium, Mohali",Punjab Kings,Delhi Capitals,field,Punjab Kings,Delhi Capitals,0.12994370948403855,4.393291841734425,Bowling-led
+1082627,2017,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,Kolkata Knight Riders,field,Sunrisers Hyderabad,Kolkata Knight Riders,1.9179522112764609,0.3206677109849245,Batting-led
+1082628,2017,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,bat,Mumbai Indians,Royal Challengers Bengaluru,-0.16882992575081168,0.45339805825242685,Bowling-led
+1082629,2017,Maharashtra Cricket Association Stadium,Rising Pune Supergiants,Gujarat Lions,field,Rising Pune Supergiants,Gujarat Lions,0.3351502313172574,0.36505140003079006,Balanced
+1082630,2017,Feroz Shah Kotla,Delhi Capitals,Sunrisers Hyderabad,field,Delhi Capitals,Sunrisers Hyderabad,1.5646651021237439,-0.7179522112764616,Batting-led
+1082631,2017,Eden Gardens,Kolkata Knight Riders,Rising Pune Supergiants,field,Rising Pune Supergiants,Kolkata Knight Riders,0.08739595719381654,0.6206677109849235,Bowling-led
