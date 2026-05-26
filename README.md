@@ -2,11 +2,19 @@
 
 Ball-by-ball IPL analytics for the Wooble **IPL Crunch '26** challenge: toss impact, phase control, player ratings, MVP tracking, and an interactive static dashboard.
 
-## Live dashboard
+## Submission links
 
-**https://rohitjishtu.github.io/ipl-crunch-26/dashboard/index.html**
+Use these in the IPL Crunch '26 submission form:
 
-Hosted free on [GitHub Pages](https://pages.github.com/) (public repo). First deploy may take 1–2 minutes after push.
+| Field | Link |
+|-------|------|
+| **GitHub repository** | https://github.com/RohitJishtu/ipl-crunch-26 |
+| **Live dashboard** | https://rohitjishtu.github.io/ipl-crunch-26/dashboard/index.html |
+| **Analysis report** | https://github.com/RohitJishtu/ipl-crunch-26/blob/main/reports/ipl_crunch_analysis_report.md |
+
+**Key insight:** The toss is nearly neutral (50.5% win rate), but what you do after winning it matters more — field-first toss winners win **53.7%** vs **44.3%** for bat-first. **Death Overs** has the largest winner–loser run-rate gap (**1.92 RPO**).
+
+The live dashboard is hosted on **GitHub Pages** (free for public repos). After you rebuild locally, commit and push to `main`; Pages redeploys in about 1–2 minutes.
 
 ## Quick start
 
@@ -90,12 +98,13 @@ Team and venue labels in the source CSV are normalized automatically (see `outpu
 
 1. Replace or update `data/att_0_1778303821_c3a907.csv` (or change `DATA_PATH` in `scripts/ipl_crunch/paths.py`).
 2. Run `python3 build_ipl_analysis.py` from `scripts/`.
-3. Refresh the browser tab for `dashboard/index.html`.
+3. Commit, push to `main`, and refresh the live dashboard URL above.
 
 ## Submission artifacts
 
-- **Report**: `reports/ipl_crunch_analysis_report.md`
-- **Dashboard**: `dashboard/index.html`
+- **Report**: [ipl_crunch_analysis_report.md](reports/ipl_crunch_analysis_report.md)
+- **Dashboard (local)**: `dashboard/index.html`
+- **Dashboard (live)**: https://rohitjishtu.github.io/ipl-crunch-26/dashboard/index.html
 - **Code**: `scripts/ipl_crunch/`
 - **Charts**: inline SVG in dashboard + tables in report
 
