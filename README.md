@@ -2,6 +2,12 @@
 
 Ball-by-ball IPL analytics for the Wooble **IPL Crunch '26** challenge: toss impact, phase control, player ratings, MVP tracking, and an interactive static dashboard.
 
+## Live dashboard
+
+**https://rohitjishtu.github.io/ipl-crunch-26/dashboard/index.html**
+
+Hosted free on [GitHub Pages](https://pages.github.com/) (public repo). First deploy may take 1–2 minutes after push.
+
 ## Quick start
 
 ```bash
